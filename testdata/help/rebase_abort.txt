@@ -1,5 +1,4 @@
 Usage: gs rebase (rb) abort (a)
-Shorthand: gs rba
 
 Abort an operation
 

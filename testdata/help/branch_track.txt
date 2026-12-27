@@ -1,5 +1,4 @@
 Usage: gs branch (b) track (tr) [<branch>] [flags]
-Shorthand: gs btr
 
 Track a branch
 

@@ -1,5 +1,4 @@
 Usage: gs upstack (us) restack (r) [flags]
-Shorthand: gs usr
 
 Restack a branch and its upstack
 

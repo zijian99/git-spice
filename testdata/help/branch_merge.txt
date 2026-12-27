@@ -1,5 +1,4 @@
 Usage: gs branch (b) merge (m) [flags]
-Shorthand: gs bm
 
 Merge a branch into trunk
 

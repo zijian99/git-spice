@@ -1,5 +1,4 @@
 Usage: gs branch (b) checkout (co) [<branch>] [flags]
-Shorthand: gs bco
 
 Switch to a branch
 

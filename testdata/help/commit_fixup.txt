@@ -1,5 +1,4 @@
 Usage: gs commit (c) fixup (f) [<commit>] [flags]
-Shorthand: gs cf
 
 Fixup a commit below the current commit
 

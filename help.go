@@ -8,7 +8,6 @@ import (
 	"strings"
 
 	"github.com/alecthomas/kong"
-	"go.abhg.dev/gs/internal/cli/shorthand"
 )
 
 const (
@@ -165,9 +164,6 @@ func (w *helpWriter) printApp(app *kong.Application) {
 
 func (w *helpWriter) printCommand(app *kong.Application, cmd *kong.Node) {
 	w.Printf("Usage: %s %s", app.Name, cmd.Summary())
-	if short, ok := shorthand.ForNode(cmd); ok {
-		w.Printf("Shorthand: %s %s", app.Name, short)
-	}
 	w.printNodeDetail(cmd, true)
 }
 

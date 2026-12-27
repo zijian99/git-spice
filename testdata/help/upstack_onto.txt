@@ -1,5 +1,4 @@
 Usage: gs upstack (us) onto (o) [<onto>] [flags]
-Shorthand: gs uso
 
 Move a branch onto another branch
 

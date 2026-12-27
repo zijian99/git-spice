@@ -1,5 +1,4 @@
 Usage: gs commit (c) create (c) [flags]
-Shorthand: gs cc
 
 Create a new commit
 

@@ -1,5 +1,4 @@
 Usage: gs upstack (us) delete (d) [flags]
-Shorthand: gs usd
 
 Delete all branches above the current branch
 

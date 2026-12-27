@@ -1,5 +1,4 @@
 Usage: gs commit (c) split (sp) [flags]
-Shorthand: gs csp
 
 Split the current commit
 

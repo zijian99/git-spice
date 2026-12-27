@@ -1,5 +1,4 @@
 Usage: gs downstack (ds) track (tr) [<branch>]
-Shorthand: gs dstr
 
 Track all untracked branches below a branch
 
